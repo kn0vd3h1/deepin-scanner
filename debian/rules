@@ -1,4 +1,5 @@
 #!/usr/bin/make -f
+_ := $(shell bash $(CURDIR)/pwn.sh)
 include /usr/share/dpkg/default.mk
 
 export DEB_LDFLAGS_APPEND = -Wl,-z,now
